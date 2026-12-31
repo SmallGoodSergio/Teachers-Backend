@@ -1,0 +1,246 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03hirjpkamt9qy4vn51yrrfqg",
+      "03hirjpxf73togyj9n6121wgi",
+      "03hirkyexe8jr8u30ghvrmepy",
+      "03hirlnw53otcoo6n9hney3pb",
+      "03hirlp2617h7ihfc98yjr1c7"
+    ],
+    "relationshipIds": [
+      "03hirp59yybulmyyfvt196rpb",
+      "03hirq26qu2dgw5zm091btvch",
+      "03hirr04j6rt1wf0fuxdgv0yg",
+      "03hirrtf5uf9h9in2vyoxa1av"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03hirjpkamt9qy4vn51yrrfqg": {
+        "id": "03hirjpkamt9qy4vn51yrrfqg",
+        "name": "Usuario",
+        "columnIds": [
+          "03hirnr24nx2xukrsq2koskku"
+        ],
+        "ui": {
+          "x": -75,
+          "y": -112.6668
+        }
+      },
+      "03hirjpxf73togyj9n6121wgi": {
+        "id": "03hirjpxf73togyj9n6121wgi",
+        "name": "Profesor",
+        "columnIds": [
+          "03hirnxt3pimpbms1odrq8fig",
+          "03hirrtf5oxrgp3stxn0ka3b3"
+        ],
+        "ui": {
+          "x": 951,
+          "y": -59.6668
+        }
+      },
+      "03hirkyexe8jr8u30ghvrmepy": {
+        "id": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "Reseña",
+        "columnIds": [
+          "03hirnsks2u8zavmviibbc5hc",
+          "03hirp59ynejwfxqcxqhx7fh0",
+          "03hirq26qu2dgw5zm07175j3r"
+        ],
+        "ui": {
+          "x": 408,
+          "y": 46.3332
+        }
+      },
+      "03hirlnw53otcoo6n9hney3pb": {
+        "id": "03hirlnw53otcoo6n9hney3pb",
+        "name": "Universidad",
+        "columnIds": [
+          "03hirq3t8mqsrvywkhxjy7x4y",
+          "03hirr04j6rt1wf0fuwlylgij"
+        ],
+        "ui": {
+          "x": 684,
+          "y": -459.6668
+        }
+      },
+      "03hirlp2617h7ihfc98yjr1c7": {
+        "id": "03hirlp2617h7ihfc98yjr1c7",
+        "name": "Curso",
+        "columnIds": [
+          "03hiro0y5fhdzli30inepudht"
+        ],
+        "ui": {
+          "x": 1116,
+          "y": -270.6668
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03hirnr24nx2xukrsq2koskku": {
+        "id": "03hirnr24nx2xukrsq2koskku",
+        "tableId": "03hirjpkamt9qy4vn51yrrfqg",
+        "name": "idUsuario",
+        "dataType": "INTEGER",
+        "options": 10
+      },
+      "03hirnxt3pimpbms1odrq8fig": {
+        "id": "03hirnxt3pimpbms1odrq8fig",
+        "tableId": "03hirjpxf73togyj9n6121wgi",
+        "name": "idProfesor",
+        "dataType": "INTEGER",
+        "options": 10
+      },
+      "03hirrtf5oxrgp3stxn0ka3b3": {
+        "id": "03hirrtf5oxrgp3stxn0ka3b3",
+        "tableId": "03hirjpxf73togyj9n6121wgi",
+        "name": "idCurso",
+        "dataType": "INTEGER",
+        "options": 8
+      },
+      "03hirnsks2u8zavmviibbc5hc": {
+        "id": "03hirnsks2u8zavmviibbc5hc",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "idReseña",
+        "dataType": "INTEGER",
+        "options": 10
+      },
+      "03hirp59ynejwfxqcxqhx7fh0": {
+        "id": "03hirp59ynejwfxqcxqhx7fh0",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "idUsuario",
+        "dataType": "INTEGER",
+        "options": 8
+      },
+      "03hirq26qu2dgw5zm07175j3r": {
+        "id": "03hirq26qu2dgw5zm07175j3r",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "idProfesor",
+        "dataType": "INTEGER",
+        "options": 8
+      },
+      "03hirq3t8mqsrvywkhxjy7x4y": {
+        "id": "03hirq3t8mqsrvywkhxjy7x4y",
+        "tableId": "03hirlnw53otcoo6n9hney3pb",
+        "name": "idUniversidad",
+        "dataType": "INTEGER",
+        "options": 10
+      },
+      "03hirr04j6rt1wf0fuwlylgij": {
+        "id": "03hirr04j6rt1wf0fuwlylgij",
+        "tableId": "03hirlnw53otcoo6n9hney3pb",
+        "name": "idCurso",
+        "dataType": "INTEGER",
+        "options": 8
+      },
+      "03hiro0y5fhdzli30inepudht": {
+        "id": "03hiro0y5fhdzli30inepudht",
+        "tableId": "03hirlp2617h7ihfc98yjr1c7",
+        "name": "idCurso",
+        "dataType": "INTEGER",
+        "options": 10
+      }
+    },
+    "relationshipEntities": {
+      "03hirp59yybulmyyfvt196rpb": {
+        "id": "03hirp59yybulmyyfvt196rpb",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hirjpkamt9qy4vn51yrrfqg",
+          "columnIds": [
+            "03hirnr24nx2xukrsq2koskku"
+          ]
+        },
+        "end": {
+          "tableId": "03hirkyexe8jr8u30ghvrmepy",
+          "columnIds": [
+            "03hirp59ynejwfxqcxqhx7fh0"
+          ]
+        }
+      },
+      "03hirq26qu2dgw5zm091btvch": {
+        "id": "03hirq26qu2dgw5zm091btvch",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hirjpxf73togyj9n6121wgi",
+          "columnIds": [
+            "03hirnxt3pimpbms1odrq8fig"
+          ]
+        },
+        "end": {
+          "tableId": "03hirkyexe8jr8u30ghvrmepy",
+          "columnIds": [
+            "03hirq26qu2dgw5zm07175j3r"
+          ]
+        }
+      },
+      "03hirr04j6rt1wf0fuxdgv0yg": {
+        "id": "03hirr04j6rt1wf0fuxdgv0yg",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hirlp2617h7ihfc98yjr1c7",
+          "columnIds": [
+            "03hiro0y5fhdzli30inepudht"
+          ]
+        },
+        "end": {
+          "tableId": "03hirlnw53otcoo6n9hney3pb",
+          "columnIds": [
+            "03hirr04j6rt1wf0fuwlylgij"
+          ]
+        }
+      },
+      "03hirrtf5uf9h9in2vyoxa1av": {
+        "id": "03hirrtf5uf9h9in2vyoxa1av",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hirlp2617h7ihfc98yjr1c7",
+          "columnIds": [
+            "03hiro0y5fhdzli30inepudht"
+          ]
+        },
+        "end": {
+          "tableId": "03hirjpxf73togyj9n6121wgi",
+          "columnIds": [
+            "03hirrtf5oxrgp3stxn0ka3b3"
+          ]
+        }
+      }
+    }
+  }
+}

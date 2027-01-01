@@ -37,8 +37,8 @@
     "relationshipIds": [
       "03hirp59yybulmyyfvt196rpb",
       "03hirq26qu2dgw5zm091btvch",
-      "03hirr04j6rt1wf0fuxdgv0yg",
-      "03hirrtf5uf9h9in2vyoxa1av"
+      "03his7n2btp4yrsnep5e09k86",
+      "03hiskfn6gd5vplf0j85469jg"
     ]
   },
   "collections": {
@@ -47,7 +47,10 @@
         "id": "03hirjpkamt9qy4vn51yrrfqg",
         "name": "Usuario",
         "columnIds": [
-          "03hirnr24nx2xukrsq2koskku"
+          "03hirnr24nx2xukrsq2koskku",
+          "03hirsc9lc8vfstjydihabyt8",
+          "03hirscyw4yvl3m67j9vvw4u3",
+          "03hirsdpq81s7rcn9b2f9ks2a"
         ],
         "ui": {
           "x": -75,
@@ -59,11 +62,11 @@
         "name": "Profesor",
         "columnIds": [
           "03hirnxt3pimpbms1odrq8fig",
-          "03hirrtf5oxrgp3stxn0ka3b3"
+          "03hirvsfax2scj08u5ldkzgwo"
         ],
         "ui": {
-          "x": 951,
-          "y": -59.6668
+          "x": 966.1896,
+          "y": -30.5533
         }
       },
       "03hirkyexe8jr8u30ghvrmepy": {
@@ -72,7 +75,10 @@
         "columnIds": [
           "03hirnsks2u8zavmviibbc5hc",
           "03hirp59ynejwfxqcxqhx7fh0",
-          "03hirq26qu2dgw5zm07175j3r"
+          "03hirq26qu2dgw5zm07175j3r",
+          "03hirvtg125hwbb1blwmz92x3",
+          "03hirvuwtn3gbprshpdumnapv",
+          "03hiskfn6gd5vplf0j5yb823x"
         ],
         "ui": {
           "x": 408,
@@ -84,22 +90,24 @@
         "name": "Universidad",
         "columnIds": [
           "03hirq3t8mqsrvywkhxjy7x4y",
-          "03hirr04j6rt1wf0fuwlylgij"
+          "03hirvpc414nhwa1x13aic6a9"
         ],
         "ui": {
-          "x": 684,
-          "y": -459.6668
+          "x": 877.671,
+          "y": -565.9954
         }
       },
       "03hirlp2617h7ihfc98yjr1c7": {
         "id": "03hirlp2617h7ihfc98yjr1c7",
         "name": "Curso",
         "columnIds": [
-          "03hiro0y5fhdzli30inepudht"
+          "03hiro0y5fhdzli30inepudht",
+          "03hirvr6h4ixk0q54nyu3w8zd",
+          "03his7n2boc5e2a65gmis6vzu"
         ],
         "ui": {
-          "x": 1116,
-          "y": -270.6668
+          "x": 1136.2532,
+          "y": -371.9326
         }
       }
     },
@@ -111,6 +119,27 @@
         "dataType": "INTEGER",
         "options": 10
       },
+      "03hirsc9lc8vfstjydihabyt8": {
+        "id": "03hirsc9lc8vfstjydihabyt8",
+        "tableId": "03hirjpkamt9qy4vn51yrrfqg",
+        "name": "nombreUsuario",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
+      "03hirscyw4yvl3m67j9vvw4u3": {
+        "id": "03hirscyw4yvl3m67j9vvw4u3",
+        "tableId": "03hirjpkamt9qy4vn51yrrfqg",
+        "name": "correoUsuario",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
+      "03hirsdpq81s7rcn9b2f9ks2a": {
+        "id": "03hirsdpq81s7rcn9b2f9ks2a",
+        "tableId": "03hirjpkamt9qy4vn51yrrfqg",
+        "name": "contraseñaUsuario",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
       "03hirnxt3pimpbms1odrq8fig": {
         "id": "03hirnxt3pimpbms1odrq8fig",
         "tableId": "03hirjpxf73togyj9n6121wgi",
@@ -118,12 +147,12 @@
         "dataType": "INTEGER",
         "options": 10
       },
-      "03hirrtf5oxrgp3stxn0ka3b3": {
-        "id": "03hirrtf5oxrgp3stxn0ka3b3",
+      "03hirvsfax2scj08u5ldkzgwo": {
+        "id": "03hirvsfax2scj08u5ldkzgwo",
         "tableId": "03hirjpxf73togyj9n6121wgi",
-        "name": "idCurso",
-        "dataType": "INTEGER",
-        "options": 8
+        "name": "nombreProfesor",
+        "dataType": "VARCHAR(20)",
+        "options": 0
       },
       "03hirnsks2u8zavmviibbc5hc": {
         "id": "03hirnsks2u8zavmviibbc5hc",
@@ -146,6 +175,27 @@
         "dataType": "INTEGER",
         "options": 8
       },
+      "03hirvtg125hwbb1blwmz92x3": {
+        "id": "03hirvtg125hwbb1blwmz92x3",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "reseñaTexto",
+        "dataType": "VARCHAR(500)",
+        "options": 0
+      },
+      "03hirvuwtn3gbprshpdumnapv": {
+        "id": "03hirvuwtn3gbprshpdumnapv",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "reseñaPuntaje",
+        "dataType": "INTEGER",
+        "options": 0
+      },
+      "03hiskfn6gd5vplf0j5yb823x": {
+        "id": "03hiskfn6gd5vplf0j5yb823x",
+        "tableId": "03hirkyexe8jr8u30ghvrmepy",
+        "name": "idCurso",
+        "dataType": "INTEGER",
+        "options": 8
+      },
       "03hirq3t8mqsrvywkhxjy7x4y": {
         "id": "03hirq3t8mqsrvywkhxjy7x4y",
         "tableId": "03hirlnw53otcoo6n9hney3pb",
@@ -153,12 +203,12 @@
         "dataType": "INTEGER",
         "options": 10
       },
-      "03hirr04j6rt1wf0fuwlylgij": {
-        "id": "03hirr04j6rt1wf0fuwlylgij",
+      "03hirvpc414nhwa1x13aic6a9": {
+        "id": "03hirvpc414nhwa1x13aic6a9",
         "tableId": "03hirlnw53otcoo6n9hney3pb",
-        "name": "idCurso",
-        "dataType": "INTEGER",
-        "options": 8
+        "name": "nombreUniversidad",
+        "dataType": "VARCHAR(20)",
+        "options": 0
       },
       "03hiro0y5fhdzli30inepudht": {
         "id": "03hiro0y5fhdzli30inepudht",
@@ -166,6 +216,20 @@
         "name": "idCurso",
         "dataType": "INTEGER",
         "options": 10
+      },
+      "03hirvr6h4ixk0q54nyu3w8zd": {
+        "id": "03hirvr6h4ixk0q54nyu3w8zd",
+        "tableId": "03hirlp2617h7ihfc98yjr1c7",
+        "name": "nombreCurso",
+        "dataType": "VARCHAR(20)",
+        "options": 0
+      },
+      "03his7n2boc5e2a65gmis6vzu": {
+        "id": "03his7n2boc5e2a65gmis6vzu",
+        "tableId": "03hirlp2617h7ihfc98yjr1c7",
+        "name": "idUniversidad",
+        "dataType": "INTEGER",
+        "options": 8
       }
     },
     "relationshipEntities": {
@@ -205,26 +269,26 @@
           ]
         }
       },
-      "03hirr04j6rt1wf0fuxdgv0yg": {
-        "id": "03hirr04j6rt1wf0fuxdgv0yg",
+      "03his7n2btp4yrsnep5e09k86": {
+        "id": "03his7n2btp4yrsnep5e09k86",
         "relationshipType": 16,
         "onDelete": 1,
         "onUpdate": 1,
         "start": {
-          "tableId": "03hirlp2617h7ihfc98yjr1c7",
+          "tableId": "03hirlnw53otcoo6n9hney3pb",
           "columnIds": [
-            "03hiro0y5fhdzli30inepudht"
+            "03hirq3t8mqsrvywkhxjy7x4y"
           ]
         },
         "end": {
-          "tableId": "03hirlnw53otcoo6n9hney3pb",
+          "tableId": "03hirlp2617h7ihfc98yjr1c7",
           "columnIds": [
-            "03hirr04j6rt1wf0fuwlylgij"
+            "03his7n2boc5e2a65gmis6vzu"
           ]
         }
       },
-      "03hirrtf5uf9h9in2vyoxa1av": {
-        "id": "03hirrtf5uf9h9in2vyoxa1av",
+      "03hiskfn6gd5vplf0j85469jg": {
+        "id": "03hiskfn6gd5vplf0j85469jg",
         "relationshipType": 16,
         "onDelete": 1,
         "onUpdate": 1,
@@ -235,9 +299,9 @@
           ]
         },
         "end": {
-          "tableId": "03hirjpxf73togyj9n6121wgi",
+          "tableId": "03hirkyexe8jr8u30ghvrmepy",
           "columnIds": [
-            "03hirrtf5oxrgp3stxn0ka3b3"
+            "03hiskfn6gd5vplf0j5yb823x"
           ]
         }
       }
